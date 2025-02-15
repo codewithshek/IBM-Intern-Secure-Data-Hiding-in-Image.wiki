@@ -124,6 +124,3 @@ IBM-Intern-Secure-Data-Hiding-in-Image is a cutting-edge web application designe
 	1. Grunt: Build a NodeJS project with npm and grunt.
 	2. Datadog Synthetics: Run Datadog Synthetic tests within your GitHub Actions workflow.
 	3. Python Package using Anaconda: Create and test a Python package on multiple Python versions using Anaconda for package management.
-
-# Footer
-© 2025 CODEWITHSHEK.
