@@ -125,15 +125,5 @@ IBM-Intern-Secure-Data-Hiding-in-Image is a cutting-edge web application designe
 	2. Datadog Synthetics: Run Datadog Synthetic tests within your GitHub Actions workflow.
 	3. Python Package using Anaconda: Create and test a Python package on multiple Python versions using Anaconda for package management.
 
-Footer
-© 2025 GitHub, Inc.
-
-Footer Navigation
-	* [Terms](https://github.com/site/terms)
-	* [Privacy](https://github.com/site/privacy)
-	* [Security](https://github.com/site/security)
-	* [Status](https://github.com/site/status)
-	* [Docs](https://github.com/site/docs)
-	* [Contact](https://github.com/contact)
-	* [Manage cookies](https://github.com/site/cookies)
-	* [Do not share my personal information](https://github.com/site/donotshare)
+# Footer
+© 2025 CODEWITHSHEK.
