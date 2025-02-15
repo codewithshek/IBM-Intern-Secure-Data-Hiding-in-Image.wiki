@@ -96,20 +96,20 @@ Made with ❤️ by D ABHISHEK YADAV as part of the IBM Cyber Security Internshi
 IBM-Intern-Secure-Data-Hiding-in-Image is a cutting-edge web application designed to protect your confidential information by securely encrypting and decrypting messages hidden within images. Leveraging advanced technologies such as HTML, CSS (Tailwind CSS), TypeScript, React, Vite, Python (Flask), Pillow, and steganography.
 
 # Topics
-	* [flask](https://github.com/topics/flask)
-	* [pillow](https://github.com/topics/pillow)
-	* [cybersecurity](https://github.com/topics/cybersecurity)
-	* [steganography](https://github.com/topics/steganography)
-	* [ibm](https://github.com/topics/ibm)
-	* [opencv-python](https://github.com/topics/opencv-python)
-	* [image-encryption](https://github.com/topics/image-encryption)
-	* [ibmskillbuild](https://github.com/topics/ibmskillbuild)
-	* [edunetfoundation](https://github.com/topics/edunetfoundation)
-	* [secure-data-hiding-in-image](https://github.com/topics/secure-data-hiding-in-image)
+* [flask](https://github.com/topics/flask)
+* [pillow](https://github.com/topics/pillow)
+* [cybersecurity](https://github.com/topics/cybersecurity)
+* [steganography](https://github.com/topics/steganography)
+* [ibm](https://github.com/topics/ibm)
+* [opencv-python](https://github.com/topics/opencv-python)
+* [image-encryption](https://github.com/topics/image-encryption)
+* [ibmskillbuild](https://github.com/topics/ibmskillbuild)
+* [edunetfoundation](https://github.com/topics/edunetfoundation)
+* [secure-data-hiding-in-image](https://github.com/topics/secure-data-hiding-in-image)
 
 # Resources
-	* [Readme](https://github.com/codewithshek/ibm-intern-secure-data-hiding-in-image/blob/master/README.md)
-	* [Activity](https://github.com/codewithshek/ibm-intern-secure-data-hiding-in-image/activity)
+* [Readme](https://github.com/codewithshek/ibm-intern-secure-data-hiding-in-image/README.md)
+* [Activity](https://github.com/codewithshek/ibm-intern-secure-data-hiding-in-image/activity)
 
 # Languages
 	* TypeScript (65.8%)
